@@ -35,7 +35,7 @@ _Note: we use the EF Power Tools and modified the T4 templates so when the DbCon
   Services Pattern Example (Business Layer Facade)  
   Adding Custom Queries to (Extending the) Repository  
   Encapsulating Query Logic with the Query Object Pattern (Reusable Queries)  
-  Invoking Stored Procedures with Service Pattern Examples  
+  [Invoking Stored Procedures with Service Pattern Examples](Stored-Procedure-with-Service-Pattern-Examples)  
 
 ### v2.x (docs updated - 3/12/2014)
   Generic Unit of Work & Extensible Repository in ASP.NET MVC & Entity Framework  
