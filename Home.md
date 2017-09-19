@@ -14,3 +14,31 @@ _Note: we use the EF Power Tools and modified the T4 templates so when the DbCon
 * Leverage the lightweight documentation (below), the documentation is indeed very lightweight and that is deliberate, as is the framework as well. **The (non-intimidating) framework has an extremely small footprint - 10 total classes, which includes the Entity Framework provider,** with this being said a the framework should also only have lightweight set of documentation that is easy, fast to read and understand. 
 
 ## Documentation
+
+### v3.3 (docs updated - 12/2/2014)
+  Adding Custom Repositories  
+  Repeatable Integration Tests with Northwind Test Db & Seed Data  
+  Using Framework in ASP.NET MVC 5 with EF, AngularJS & Kendo UI  
+  Find Object by Primary Key(s)  
+  Inserting & Update (Upsert) / CRUD with a Complex Object Graph with Different States  
+  Deep Loading a Complex Object Graph  
+  Performing Async Selects with Includes and Sorting  
+  Object Graph State(s) while Disconnected or Between different DataContext(s)  
+  Query Against Entity Framework or IQueryable Directly  
+  ASP Identity Integration (thanks to Neilski)  
+
+### v3.2 (docs updated - 9/23/2014)
+  Quick CRUD Samples in LINQPad  
+  Transactions, Scope, Commits and Rollbacks  
+  Quick Setup in ASP.NET MVC 5 (Video) Walkthrough  
+  ASP.NET MVC Controller & DI/IoC (DbContext Singleton Behavior Registration)  
+  Services Pattern Example (Business Layer Facade)  
+  Adding Custom Queries to (Extending the) Repository  
+  Encapsulating Query Logic with the Query Object Pattern (Reusable Queries)  
+  Invoking Stored Procedures with Service Pattern Examples  
+
+### v2.x (docs updated - 3/12/2014)
+  Generic Unit of Work & Extensible Repository in ASP.NET MVC & Entity Framework  
+
+### v1.x (docs updated - 1/7/2014)
+  Generic Unit of Work and Repository Introduction & Overview  
