@@ -7,10 +7,10 @@ Note: we use the [EF Power Tools from EF Team](https://visualstudiogallery.msdn.
 
 ## Optional (recommended) Readings
 
-Download the source code, **(IMPORTANT:) compile and run all the unit and integration tests, almost all implementation questions can be answered by reviewing them e.g. `CustomerRepositoryTests`. **
-Review integration test e.g. CustomerRepositoryTest.cs, this is the most comprehensive tests and will run against a database, which illustrates most of the core features of the framework. If time permits review the other integration tests as well, this shouldn't take more than 15 minutes. 
-Review CustomerControllers.cs, this illustrates how to leverage the framework in ASP.NET MVC for all typical CRUD like activity. 
-Review UnityConfig.cs, this illustrates DI/IoC configuration of the framework, most importantly Singleton like behavior that the `IDataContext` that is bound to the lifecycle of an `HttpRequest`, this is needed regardless of which brand or type of DI/IoC framework you are using. 
-Leverage the lightweight documentation (below), the documentation is indeed very lightweight and that is deliberate, as is the framework as well. **The (non-intimidating) framework has an extremely small footprint - 10 total classes, which includes the Entity Framework provider**, with this being said a the framework should also only have lightweight set of documentation that is easy, fast to read and understand. 
+* Download the source code, **(IMPORTANT:) compile and run all the unit and integration tests, almost all implementation questions can be answered by reviewing them e.g. `CustomerRepositoryTests`.** 
+* Review integration test e.g. CustomerRepositoryTest.cs, this is the most comprehensive tests and will run against a database, which illustrates most of the core features of the framework. If time permits review the other integration tests as well, this shouldn't take more than 15 minutes. 
+* Review CustomerControllers.cs, this illustrates how to leverage the framework in ASP.NET MVC for all typical CRUD like activity. 
+* Review UnityConfig.cs, this illustrates DI/IoC configuration of the framework, most importantly Singleton like behavior that the `IDataContext` that is bound to the lifecycle of an `HttpRequest`, this is needed regardless of which brand or type of DI/IoC framework you are using. 
+* Leverage the lightweight documentation (below), the documentation is indeed very lightweight and that is deliberate, as is the framework as well. **The (non-intimidating) framework has an extremely small footprint - 10 total classes, which includes the Entity Framework provider,** with this being said a the framework should also only have lightweight set of documentation that is easy, fast to read and understand. 
 
 ## Documentation
