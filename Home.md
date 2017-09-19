@@ -33,7 +33,7 @@ _Note: we use the EF Power Tools and modified the T4 templates so when the DbCon
   Quick Setup in ASP.NET MVC 5 (Video) Walkthrough  
   ASP.NET MVC Controller & DI/IoC (DbContext Singleton Behavior Registration)  
   Services Pattern Example (Business Layer Facade)  
-  Adding Custom Queries to (Extending the) Repository  
+  [Adding Custom Queries to (Extending the) Repository](Adding-Custom-Queries-to-Repository)  
   [Encapsulating Query Logic with the Query Object Pattern (Reusable Queries)](Encapsulating-Query-Logic-with-the-Query-Object-Pattern-(Reusable-Queries))  
   [Invoking Stored Procedures with Service Pattern Examples](Stored-Procedure-with-Service-Pattern-Examples)  
 
