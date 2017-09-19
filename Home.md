@@ -34,7 +34,7 @@ _Note: we use the EF Power Tools and modified the T4 templates so when the DbCon
   ASP.NET MVC Controller & DI/IoC (DbContext Singleton Behavior Registration)  
   Services Pattern Example (Business Layer Facade)  
   Adding Custom Queries to (Extending the) Repository  
-  Encapsulating Query Logic with the Query Object Pattern (Reusable Queries)  
+  [Encapsulating Query Logic with the Query Object Pattern (Reusable Queries)](Encapsulating-Query-Logic-with-the-Query-Object-Pattern-(Reusable-Queries))  
   [Invoking Stored Procedures with Service Pattern Examples](Stored-Procedure-with-Service-Pattern-Examples)  
 
 ### v2.x (docs updated - 3/12/2014)
