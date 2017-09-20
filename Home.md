@@ -31,7 +31,7 @@ _Note: we use the EF Power Tools and modified the T4 templates so when the DbCon
   Quick CRUD Samples in LINQPad  
   Transactions, Scope, Commits and Rollbacks  
   Quick Setup in ASP.NET MVC 5 (Video) Walkthrough  
-  ASP.NET MVC Controller & DI/IoC (DbContext Singleton Behavior Registration)  
+  [ASP.NET MVC Controller & DI/IoC (DbContext Singleton Behavior Registration)](ASP.NET-MVC-5-Controller-Example-with-Async)  
   [Services Pattern Example (Business Layer Facade)](Services-Pattern-Example)  
   [Adding Custom Queries to (Extending the) Repository](Adding-Custom-Queries-to-Repository)  
   [Encapsulating Query Logic with the Query Object Pattern (Reusable Queries)](Encapsulating-Query-Logic-with-the-Query-Object-Pattern-(Reusable-Queries))  
