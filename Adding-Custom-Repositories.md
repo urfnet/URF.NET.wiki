@@ -4,7 +4,7 @@
 
 This allows you to access all Repositories in your application the same way, so that it's consistent for all Repositories not just for database (EF) ones.
 
-```
+```csharp
 [TestMethod]
 public void GetCustomRepositoryFromOtherRepository()
 {
