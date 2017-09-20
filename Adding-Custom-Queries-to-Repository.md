@@ -1,6 +1,6 @@
 Add extension method for `IRepository<TEntity>` or (if async) `IRepostioryAsync<TEntity>`  
 _*Note: all things returned from Repository layer are of type `TEntity` or `IEnumerable<TEntity>` and not `IQueryable<TEntity>`, addressing compartmentalization concern that all queries are actually happening in the Repository layer._  
-```
+```csharp
 public static class CustomerRepository
 {
     public static decimal GetCustomerOrderTotalByYear(
