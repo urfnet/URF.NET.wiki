@@ -1,6 +1,6 @@
 Note: The following are typically injected: `IRepositoryProvider`, `IDataContextAsync`, `IRepository`, `IRepositoryAsync` vs. manually instantiated as they are in the code samples below.
 
-```
+```csharp
 private readonly IRepositoryProvider _repositoryProvider = new RepositoryProvider(new RepositoryFactories());
 
 using (IDataContextAsync context = new NorthwindContext())
