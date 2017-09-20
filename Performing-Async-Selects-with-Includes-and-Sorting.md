@@ -1,7 +1,7 @@
 Note: The following are typically injected: `IRepositoryProvider`, `IDataContextAsync`, `IDataContextAsync`, `IRepository`, `IRepositoryAsync` vs. manually instantiated as they are in the code samples below.
 
 This example queries three levels deep (`Customer` > `Order` -> `OrderDetails`) and sorts on `CompanyName` then `ContactName` respectively. 
-```
+```csharp
 private readonly IRepositoryProvider _repositoryProvider = new RepositoryProvider(new RepositoryFactories());
 
 using (IDataContextAsync context = new NorthwindContext())
