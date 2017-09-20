@@ -23,7 +23,7 @@ _Note: we use the EF Power Tools and modified the T4 templates so when the DbCon
   Inserting & Update (Upsert) / CRUD with a Complex Object Graph with Different States  
   Deep Loading a Complex Object Graph  
   Performing Async Selects with Includes and Sorting  
-  Object Graph State(s) while Disconnected or Between different DataContext(s)  
+  [Object Graph State(s) while Disconnected or Between different DataContext(s)](Object-Graph-State(s)-while-Disconnected-or-Between-different-DataContext(s))  
   [Query Against Entity Framework or IQueryable Directly](Query-Against-Entity-Framework-or-IQueryable-Directly)  
   [ASP Identity Integration](https://github.com/Neilski/URF-Identity) (thanks to [Neilski](https://github.com/Neilski))  
 
