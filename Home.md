@@ -20,7 +20,7 @@ _Note: we use the EF Power Tools and modified the T4 templates so when the DbCon
   Repeatable Integration Tests with Northwind Test Db & Seed Data  
   Using Framework in ASP.NET MVC 5 with EF, AngularJS & Kendo UI  
   Find Object by Primary Key(s)  
-  Inserting & Update (Upsert) / CRUD with a Complex Object Graph with Different States  
+  [Inserting & Update (Upsert) / CRUD with a Complex Object Graph with Different States](Inserting-a-Complex-Object-Graph)  
   [Deep Loading a Complex Object Graph](Deep-Loading-a-Complex-Object-Graph)  
   [Performing Async Selects with Includes and Sorting](Performing-Async-Selects-with-Includes-and-Sorting)  
   [Object Graph State(s) while Disconnected or Between different DataContext(s)](Object-Graph-State(s)-while-Disconnected-or-Between-different-DataContext(s))  
