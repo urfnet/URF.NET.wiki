@@ -6,7 +6,7 @@ Use your choice of a DI & IoC framework, although DI & IoC are not required, it 
 
 Northwind.Web.App_Start.UnityConfig.cs
 
-```
+```csharp
 public static void RegisterTypes(IUnityContainer container)
 {
     container
@@ -18,7 +18,7 @@ public static void RegisterTypes(IUnityContainer container)
 
 Northwind.Api.CustomerController.cs
 
-```
+```csharp
 public class CustomerController : ODataController
 {
     private readonly IRepositoryAsync<Customer> _customerRepository;
