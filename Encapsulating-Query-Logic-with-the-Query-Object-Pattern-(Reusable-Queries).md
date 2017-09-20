@@ -2,7 +2,7 @@ Examples done in [LINQPad](http://linqpad.com/)
 
 ## Northwind.Repository.Queries.OrderSalesQuery.cs Simple Query Object
 
-```
+```csharp
 public class OrderSalesQuery : QueryObject<Order>
 {
     public decimal Amount { get; set; }
