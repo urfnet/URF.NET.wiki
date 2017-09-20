@@ -29,7 +29,7 @@ _Note: we use the EF Power Tools and modified the T4 templates so when the DbCon
 
 ### v3.2 (docs updated - 9/23/2014)
   Quick CRUD Samples in LINQPad  
-  Transactions, Scope, Commits and Rollbacks  
+  [Transactions, Scope, Commits and Rollbacks](Transactions)  
   Quick Setup in ASP.NET MVC 5 (Video) Walkthrough  
   [ASP.NET MVC Controller & DI/IoC (DbContext Singleton Behavior Registration)](ASP.NET-MVC-5-Controller-Example-with-Async)  
   [Services Pattern Example (Business Layer Facade)](Services-Pattern-Example)  
