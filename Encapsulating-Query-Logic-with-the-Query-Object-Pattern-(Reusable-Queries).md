@@ -23,7 +23,7 @@ public class OrderSalesQuery : QueryObject<Order>
 
 ## Querying with the OrderSalesQuery.cs
 
-```
+```csharp
 var orderRepository = new Repository<Order>(this);
 	
 var orders = orderRepository
@@ -39,7 +39,7 @@ var orders = orderRepository
 
 ## Northwind.Repository.Queries.CustomerLogisticsQuery.cs Fluent Query Object
 
-```
+```csharp
     public class CustomerLogisticsQuery : QueryObject<Customer>
     {
         public CustomerLogisticsQuery FromCountry(string country)
@@ -83,7 +83,7 @@ var orders = orderRepository
 
 ## Using the reusable CustomerLogisticsQuery and CustomerSalesQuery together by chaining them together.
 
-```
+```csharp
 var customerRepository = new Repository<Customer>(this);
 
 var query1 = new CustomerLogisticsQuery()
