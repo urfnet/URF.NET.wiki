@@ -1,6 +1,6 @@
 Note: The following are typically injected: `IRepositoryProvider`, `IDataContextAsync`, `IDataContextAsync`, `IRepository`, `IRepositoryAsync` vs. manually instantiated as they are in the code samples below.
 
-```
+```csharp
 // Create new customer
 using (IDataContextAsync context = new NorthwindContext())
 using (IUnitOfWorkAsync unitOfWork = new UnitOfWork(context, _repositoryProvider))
