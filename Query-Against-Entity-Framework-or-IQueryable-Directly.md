@@ -4,7 +4,7 @@ Every `IRepository` or `IRepositoryAsync` has a method (intuitively) named: `Que
 
 The pattern is every thing CRUD should be at the Repository layer, and everything with business logic should live in the Services layer. In an ASP.NET MVC application your Controllers should only be injected with IServices, this is the best of the best practices approach and also for Separation of Concerns. The query below should live in `ICustomerService`, `CustomerService` and be injected into whatever would be consuming this query.
 
-```
+```csharp
  var customers = _customerService
                     .Queryable()
                     .Include(t => t
