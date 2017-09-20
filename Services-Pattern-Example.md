@@ -3,7 +3,7 @@ _Example: Northwind.Service.CustomerService.cs_
 
 *All methods from `Service<TEntity>` are overridable, so that business logic can be added. Business logic should only be in Service Layer and not in the Repository Layer to address Separation of Concerns.
 
-```
+```csharp
 public interface ICustomerService : IService<Customer>
 {
     // Add any custom business logic (methods) here
@@ -31,7 +31,7 @@ public class CustomerService : Service<Customer>, ICustomerService
 ## Register Service with IoC & DI Container
 _Example: Northwind.AppStart.UnitConfig.cs_
 
-```
+```csharp
 container
     .RegisterType<IDataContextAsync, NorthwindContext>(new PerRequestLifetimeManager())
     .RegisterType<IUnitOfWorkAsync, UnitOfWork>(new PerRequestLifetimeManager())
@@ -46,7 +46,7 @@ _Example: Northwind.WebApi.ProductController.cs_
 Can leverage the Northwind.Web.CodeTemplates.ODataControllerWithContext.t4 template (copy to project)
 Right click -> Add New Controller -> Web Api 2 OData Controller with actions, using Entity Framework (will use this T4 template)
 
-```
+```csharp
 public class ProductController : ODataController
 {
     private readonly IProductService _productService;
