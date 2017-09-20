@@ -1,7 +1,7 @@
 Built in transaction handling in UnitOfWork
 LinqPad Example 
 
-```
+```csharp
 var productRepository = new Repository<Product>(this);
 var product2 = await productRepository.FindAsync(7);
 product2.Dump();
