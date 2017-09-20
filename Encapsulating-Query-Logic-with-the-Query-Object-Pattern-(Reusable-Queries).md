@@ -39,45 +39,45 @@ var orders = orderRepository
 ## Northwind.Repository.Queries.CustomerLogisticsQuery.cs Fluent Query Object
 
 ```csharp
-    public class CustomerLogisticsQuery : QueryObject<Customer>
+public class CustomerLogisticsQuery : QueryObject<Customer>
+{
+    public CustomerLogisticsQuery FromCountry(string country)
     {
-        public CustomerLogisticsQuery FromCountry(string country)
-        {
-            Add(x => x.Country == country);
-            return this;
-        }
-
-        public CustomerLogisticsQuery LivesInCity(string city)
-        {   
-            Add(x => x.City == city);
-            return this;
-        }
+        Add(x => x.Country == country);
+        return this;
     }
+
+    public CustomerLogisticsQuery LivesInCity(string city)
+    {   
+        Add(x => x.City == city);
+        return this;
+    }
+}
 ```
 
 ## Northwind.Repository.Queries.CustomerSalesQuery.cs Fluent Query Object
 
 ```csharp
-    public class CustomerSalesQuery : QueryObject<Customer>
+public class CustomerSalesQuery : QueryObject<Customer>
+{
+    public CustomerSalesQuery WithPurchasesMoreThan(decimal amount)
     {
-        public CustomerSalesQuery WithPurchasesMoreThan(decimal amount)
-        {
-            Add(x => x.Orders
-                .SelectMany(y => y.OrderDetails)
-                .Sum(z => z.UnitPrice * z.Quantity) > amount);
+        Add(x => x.Orders
+            .SelectMany(y => y.OrderDetails)
+            .Sum(z => z.UnitPrice * z.Quantity) > amount);
 
-            return this;
-        }
-
-        public CustomerSalesQuery WithQuantitiesMoreThan(decimal quantity)
-        {
-            Add(x => x.Orders
-                .SelectMany(y => y.OrderDetails)
-                .Sum(z => z.Quantity) > quantity);
-
-            return this;
-        }
+        return this;
     }
+
+    public CustomerSalesQuery WithQuantitiesMoreThan(decimal quantity)
+    {
+        Add(x => x.Orders
+            .SelectMany(y => y.OrderDetails)
+            .Sum(z => z.Quantity) > quantity);
+
+        return this;
+    }
+}
 ```
 
 ## Using the reusable CustomerLogisticsQuery and CustomerSalesQuery together by chaining them together.
