@@ -149,7 +149,7 @@ public static void RegisterTypes(IUnityContainer container)
 
 ## Consume Procedures in your Application
 
-```
+```csharp
 public class ProcedureController : ApiController
 {
     private readonly IStoredProcedureService _storedProcedureService;
