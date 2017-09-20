@@ -3,7 +3,7 @@ There are the **only two (2)** requirements to bootstrap your app and integrate
 _Note: we use the [EF Power Tools from EF Team](https://visualstudiogallery.msdn.microsoft.com/72a60b14-1581-4b9b-89f2-846072eff19d), and modified the T4 templates to generate our entities to inherit Entity.cs._ 
 2. Your `DbContext `is required to inherit from [DataContext](https://github.com/lelong37/URF/blob/master/main/Source/Repository.Pattern.Ef6/DataContext.cs).
 _Note: we use the EF Power Tools and modified the T4 templates so when the DbContext is generated it already inherits `DataContext`._  
-3. You can download URF source code and projects and include them directly into your solution so you can make changes as they are needed for your use cases, after all the framework is **extremely lightweight, designed to have a very small footprint and has less than 10 classes** or simply add the URF Nuget packages to your solution/projects. For a good guide and sample/seed application on what to reference where, simply download our sample solution from this repo.
+3. You can download URF source code and projects and include them directly into your solution so you can make changes as they are needed for your use cases, after all the framework is **extremely lightweight, designed to have a very small footprint and has less than 10 classes** or simply add the URF Nuget packages to your solution/projects. For a good guide and sample/seed application on what to reference where, simply download our sample (https://github.com/lelong37/URF/tree/master/main/Sample) solution from this repo.
 
 ## Optional (recommended) Readings
 
