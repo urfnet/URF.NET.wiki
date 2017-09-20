@@ -1,6 +1,6 @@
 ## Create Stored Procedure Interface
 
-```
+```csharp
 public interface INorthwindStoredProcedures
 {
     IEnumerable<CustomerOrderHistory> CustomerOrderHistory(string customerID);
@@ -14,7 +14,7 @@ public interface INorthwindStoredProcedures
 
 ## Create partial DataContext and implement Stored Procedure interface
 
-```
+```csharp
 public partial class NorthwindContext : INorthwindStoredProcedures
 {
     public IEnumerable<CustomerOrderHistory> CustomerOrderHistory(string customerID)
@@ -88,7 +88,7 @@ public partial class NorthwindContext : INorthwindStoredProcedures
 ## Implement Service Interface for Stored Procedure Service
 This step is for best practices, not required.
 
-```
+```csharp
 public interface IStoredProcedureService
 {
     IEnumerable<CustomerOrderHistory> CustomerOrderHistory(string customerID);
@@ -101,7 +101,7 @@ public interface IStoredProcedureService
 ## Create Service to Expose Procedure Calls
 This step is for best practices, not required.
 
-```
+```csharp
 public class StoredProcedureService : IStoredProcedureService
 {
     private readonly INorthwindStoredProcedures _storedProcedures;
@@ -131,7 +131,7 @@ public class StoredProcedureService : IStoredProcedureService
 ## If Using DI & IoC Framework, Register Bindings
 
 
-```
+```csharp
 public static void RegisterTypes(IUnityContainer container)
 {
     container
