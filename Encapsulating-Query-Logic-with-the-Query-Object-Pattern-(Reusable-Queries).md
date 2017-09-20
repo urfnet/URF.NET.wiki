@@ -36,7 +36,6 @@ var orders = orderRepository
 	.Select();
 ```
 
-
 ## Northwind.Repository.Queries.CustomerLogisticsQuery.cs Fluent Query Object
 
 ```csharp
@@ -58,7 +57,7 @@ var orders = orderRepository
 
 ## Northwind.Repository.Queries.CustomerSalesQuery.cs Fluent Query Object
 
-```
+```csharp
     public class CustomerSalesQuery : QueryObject<Customer>
     {
         public CustomerSalesQuery WithPurchasesMoreThan(decimal amount)
