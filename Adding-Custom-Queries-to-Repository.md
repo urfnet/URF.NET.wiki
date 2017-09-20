@@ -49,7 +49,7 @@ public static class CustomerRepository
 ```
 ## Best practice, expose this through your service layer
 
-```
+```csharp
 /// <summary>
 ///     Add any custom business logic (methods) here
 /// </summary>
@@ -105,7 +105,7 @@ public class CustomerService : Service<Customer>, ICustomerService
 }
 ```
 ## Example in Web Api
-```
+```csharp
 public class CustomerController : WebApi
 {
     private readonly ICustomerService _customerService;
