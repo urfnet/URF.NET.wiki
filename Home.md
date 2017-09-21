@@ -41,4 +41,4 @@ _Note: we use the EF Power Tools and modified the T4 templates so when the DbCon
   Generic Unit of Work & Extensible Repository in ASP.NET MVC & Entity Framework  
 
 ### v1.x (docs updated - 1/7/2014)
-  Generic Unit of Work and Repository Introduction & Overview  
+  [Generic Unit of Work and Repository Introduction & Overview](https://blog.longle.io/2013/05/11/genericizing-the-unit-of-work-pattern-repository-pattern-with-entity-framework-in-mvc/)  
