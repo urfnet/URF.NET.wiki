@@ -18,7 +18,7 @@ _Note: we use the EF Power Tools and modified the T4 templates so when the DbCon
 ### v3.3 (docs updated - 12/2/2014)
   [Adding Custom Repositories](Adding-Custom-Repositories)  
   [Repeatable Integration Tests with Northwind Test Db & Seed Data](Repeatable-Integration-Tests)  
-  Using Framework in ASP.NET MVC 5 with EF, AngularJS & Kendo UI  
+  [Using Framework in ASP.NET MVC 5 with EF, AngularJS & Kendo UI](https://blog.longle.io/2014/05/01/angularjs-kendo-ui-using-angular-kendo-with-asp-net-mvc-5-web-api-odata/)  
   [Find Object by Primary Key(s)](Find-Object-by-Primary-Key(s))  
   [Inserting & Update (Upsert) / CRUD with a Complex Object Graph with Different States](Inserting-a-Complex-Object-Graph)  
   [Deep Loading a Complex Object Graph](Deep-Loading-a-Complex-Object-Graph)  
