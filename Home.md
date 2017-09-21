@@ -38,7 +38,7 @@ _Note: we use the EF Power Tools and modified the T4 templates so when the DbCon
   [Invoking Stored Procedures with Service Pattern Examples](Stored-Procedure-with-Service-Pattern-Examples)  
 
 ### v2.x (docs updated - 3/12/2014)
-  Generic Unit of Work & Extensible Repository in ASP.NET MVC & Entity Framework  
+  [Generic Unit of Work & Extensible Repository in ASP.NET MVC & Entity Framework](https://blog.longle.io/2013/10/09/upgrading-to-async-with-entity-framework-mvc-odata-asyncentitysetcontroller-kendo-ui-glimpse-generic-unit-of-work-repository-framework-v2-0/)  
 
 ### v1.x (docs updated - 1/7/2014)
   [Generic Unit of Work and Repository Introduction & Overview](https://blog.longle.io/2013/05/11/genericizing-the-unit-of-work-pattern-repository-pattern-with-entity-framework-in-mvc/)  
