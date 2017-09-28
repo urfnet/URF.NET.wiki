@@ -1,1 +1,1 @@
-URF - Unit of Work & Repository Pattern
+URF - Unit of Work & Repository Pattern Framework
