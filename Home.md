@@ -15,7 +15,7 @@ _Note: we use the EF Power Tools and modified the T4 templates so when the DbCon
 
 ## Documentation
 
-### v3.3 (docs updated - 12/2/2014)
+### v3.3
   [Adding Custom Repositories](Adding-Custom-Repositories)  
   [Repeatable Integration Tests with Northwind Test Db & Seed Data](Repeatable-Integration-Tests)  
   [Using Framework in ASP.NET MVC 5 with EF, AngularJS & Kendo UI](https://blog.longle.io/2014/05/01/angularjs-kendo-ui-using-angular-kendo-with-asp-net-mvc-5-web-api-odata/)  
@@ -27,7 +27,7 @@ _Note: we use the EF Power Tools and modified the T4 templates so when the DbCon
   [Query Against Entity Framework or IQueryable Directly](Query-Against-Entity-Framework-or-IQueryable-Directly)  
   [ASP Identity Integration](https://github.com/Neilski/URF-Identity) (thanks to [Neilski](https://github.com/Neilski))  
 
-### v3.2 (docs updated - 9/23/2014)
+### v3.2
   Quick CRUD Samples in LINQPad  
   [Transactions, Scope, Commits and Rollbacks](Transactions)  
   [Quick Setup in ASP.NET MVC 5 (Video) Walkthrough](https://www.youtube.com/watch?v=QwwfTWMrM9k) (Note: there have been braking changes since the release of this video, updating video in progress)  
@@ -37,8 +37,8 @@ _Note: we use the EF Power Tools and modified the T4 templates so when the DbCon
   [Encapsulating Query Logic with the Query Object Pattern (Reusable Queries)](Encapsulating-Query-Logic-with-the-Query-Object-Pattern-(Reusable-Queries))  
   [Invoking Stored Procedures with Service Pattern Examples](Stored-Procedure-with-Service-Pattern-Examples)  
 
-### v2.x (docs updated - 3/12/2014)
+### v2.x
   [Generic Unit of Work & Extensible Repository in ASP.NET MVC & Entity Framework](https://blog.longle.io/2013/10/09/upgrading-to-async-with-entity-framework-mvc-odata-asyncentitysetcontroller-kendo-ui-glimpse-generic-unit-of-work-repository-framework-v2-0/)  
 
-### v1.x (docs updated - 1/7/2014)
+### v1.x
   [Generic Unit of Work and Repository Introduction & Overview](https://blog.longle.io/2013/05/11/genericizing-the-unit-of-work-pattern-repository-pattern-with-entity-framework-in-mvc/)  
