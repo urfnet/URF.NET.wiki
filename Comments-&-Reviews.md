@@ -1,4 +1,4 @@
-Thanks to all who have implemented their projects using URF and the positive feedback from the community..! :)
+Thanks to all who have implemented their projects using URF and the positive feedback from the community..!
 
 * I would like say I m a fan of your framework (and the new wiki doc available is a huge bonus *thumb up).
 Thanks for your work and the share.  
