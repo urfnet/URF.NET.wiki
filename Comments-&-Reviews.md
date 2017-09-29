@@ -1,5 +1,7 @@
 
-
+* I would like say I m a fan of your framework (and the new wiki doc available is a huge bonus *thumb up).
+Thanks for your work and the share.  
+by Raphael Dhainaut on Sep 29, 2017 at 2:52 AM
 
 * Excellent project. Eagerly waiting for the new vNext release.  
 by [vin2454](https://www.codeplex.com/site/users/view/vin2454) on Feb 24 at 6:56 AM
