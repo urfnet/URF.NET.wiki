@@ -44,17 +44,17 @@ by [**beziel](https://www.codeplex.com/site/users/view/beziel) on Jun 2, 2014 @ 
 Reply by [**lelong37](https://github.com/lelong37) (Coordinator) on Jun 3, 2014 @ 1:20 PM 
      
 *  Very good work. Please keep improving this framework.  
-by [**yzjuandedios](https://www.codeplex.com/site/users/view/yzjuandedios) on Jun 1, 2014 @ 2:49 PM  
+by [**yzjuandedios**](https://www.codeplex.com/site/users/view/yzjuandedios) on Jun 1, 2014 @ 2:49 PM  
     * Thanks for the positive feedback, yzjuandedios.  
-Reply by [**lelong37](https://github.com/lelong37) (Coordinator) on Jun 3, 2014 @ 1:21 PM   
+Reply by [**lelong37**](https://github.com/lelong37) (Coordinator) on Jun 3, 2014 @ 1:21 PM   
      
 *  Simply "Awesome" ;)  
-by [**AnkeshDave](https://www.codeplex.com/site/users/view/AnkeshDave) on May 13, 2014 @ 5:40 AM   
+by [**AnkeshDave**](https://www.codeplex.com/site/users/view/AnkeshDave) on May 13, 2014 @ 5:40 AM   
     * Thanks for the positive feedback AnkeshDave.  
-Reply by [**lelong37](https://github.com/lelong37) (Coordinator) on Sep 23, 2014 @ 1:26 PM   
+Reply by [**lelong37**](https://github.com/lelong37) (Coordinator) on Sep 23, 2014 @ 1:26 PM   
      
 *  More than Excellent! Perfect practice for Generic Unit of Work & Repositories  
-by [**burakkanmaz](https://www.codeplex.com/site/users/view/burakkanmaz) on Mar 16, 2014 @ 7:48 AM  
+by [**burakkanmaz**](https://www.codeplex.com/site/users/view/burakkanmaz) on Mar 16, 2014 @ 7:48 AM  
 
 *  Thanks for the positive feedback burakkanmaz.  
-Reply by [**lelong37](https://github.com/lelong37) (Coordinator) on Sep 23, 2014 @ 1:26 PM   
+Reply by [**lelong37**](https://github.com/lelong37) (Coordinator) on Sep 23, 2014 @ 1:26 PM   
