@@ -1,9 +1,24 @@
 There are the **only two (2)** requirements to bootstrap your app and integrate with the framework.
+
 1. All entities are required to implement `ITrackable`, we've done this through implementing a base entity class ([Entity.cs](https://github.com/lelong37/URF/blob/master/main/Source/Repository.Pattern.Ef6/Entity.cs)) which are entities inherit (e.g. [Customer.cs](https://github.com/lelong37/URF/blob/master/main/Sample/Northwind.Entities/Models/Customer.cs)).
 _Note: we use the [EF Power Tools from EF Team](https://visualstudiogallery.msdn.microsoft.com/72a60b14-1581-4b9b-89f2-846072eff19d), and modified the T4 templates to generate our entities to inherit Entity.cs._ 
+
 2. Your `DbContext `is required to inherit from [DataContext](https://github.com/lelong37/URF/blob/master/main/Source/Repository.Pattern.Ef6/DataContext.cs).
-_Note: we use the EF Power Tools and modified the T4 templates so when the DbContext is generated it already inherits `DataContext`._  
-3. You can download URF source code and projects and include them directly into your solution so you can make changes as they are needed for your use cases, after all the framework is **extremely lightweight, designed to have a very small footprint and has less than 10 classes** or simply add the URF Nuget packages to your solution/projects. For a good guide and sample/seed application on what to reference where, simply download our sample (https://github.com/lelong37/URF/tree/master/main/Sample) solution from this repo.
+_Note: we use the EF Power Tools and modified the T4 templates so when the DbContext is generated it already inherits `DataContext`.
+
+Note:
+
+* Option A: Download sourcecode add projects directly into your solution, and reference them from your projects
+  * Ability to make changes easily to URF
+  * Edge case features e.g. Batch Inserts, etc.
+* Option B: Install all required [URF Nuget Packages](https://www.nuget.org/packages?q=urfN).
+  * Decreasing your applications footprint
+  * Often times less is more, e.g. less packages, less to build, less to compile, etc...
+
+1. You can download URF source code and projects and simply include them directly into your solution, for projects to reference them. 
+  2. This provides the ability to make changes to the actual Framework, as they are needed for customization, edge case features, enhancements specific to a team's / clients domain. After all the framework is **extremely lightweight, designed from it's inception to have an extremely small footprint e.g "URF Framework has less than 10 classes** or simply add the URF Nuget packages to your solution/projects. For a good guide and sample/seed application on what to reference where, simply clone URF repo, master branch @  https://github.com/lelong37/URF/tree/master/main/Sample, and most importantly - have fun, because now you can let your team and boss know now, you've just save everyone an *iteration or two (2). (e.g. 2 or 4 weeks :)
+
+_*Note: iteration estimation around 2 business weeks._
 
 ## Optional (recommended) Readings
 
