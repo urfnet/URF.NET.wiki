@@ -1,1 +1,1 @@
-The Official [URF Team](https://github.com/lelong37/URF/graphs/contributors) | Docs: https://goo.gl/6zh9zp | Subscribe URF Updates: [@lelong37](http://twitter.com/lelong37) | Blog: [blog.longle.io](http://blog.longle.io)
+The Official [URF Team](https://github.com/lelong37/URF/graphs/contributors) | Docs: [goo.gl/6zh9zp](https://goo.gl/6zh9zp) | Subscribe URF Updates: [@lelong37](http://twitter.com/lelong37) | Blog: [blog.longle.io](http://blog.longle.io)
