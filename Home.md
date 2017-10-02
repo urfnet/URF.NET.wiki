@@ -6,11 +6,11 @@ _Note: we use the [EF Power Tools from EF Team](https://visualstudiogallery.msdn
 2. Your `DbContext `is required to inherit from [DataContext](https://github.com/lelong37/URF/blob/master/main/Source/Repository.Pattern.Ef6/DataContext.cs).
 _Note: we use the EF Power Tools and modified the T4 templates so when the DbContext is generated it already inherits `DataContext`.
 
-Note:
+Installation Notes:
 
-* Option A: Download sourcecode add projects directly into your solution, and reference them from your projects
-  * Ability to make changes easily to URF
-  * Edge case features e.g. Batch Inserts, etc.
+* Option A: Download (clone) sourcecode directly add reference to URF projects directly into your solution/project, and reference them from your projects
+  * Ability to make direct and easy updates to URF
+  * Ability to implement Edge case features e.g. Batch Inserts, etc.
 * Option B: Install all required [URF Nuget Packages](https://www.nuget.org/packages?q=urfN).
   * Decreasing your applications footprint
   * Often times less is more, e.g. less packages, less to build, less to compile, etc...
