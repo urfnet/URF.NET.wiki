@@ -1,1 +1,1 @@
-URF - Unit of Work & Repository Pattern Framework
+The Official [URF Team](https://github.com/lelong37/URF/graphs/contributors) | Docs: https://goo.gl/6zh9zp | Subscribe URF Updates: [@lelong37](http://twitter.com/lelong37)
