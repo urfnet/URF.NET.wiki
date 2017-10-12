@@ -37,6 +37,9 @@ by [**varunmaggo**](https://www.codeplex.com/site/users/view/varunmaggo) on Sep 
 by [**gayancc**](https://www.codeplex.com/site/users/view/gayancc) on Jun 24, 2014 @ 2:39 AM  
     * Thanks for the positive feedback gayancc, we'll continue to do our best.  
 Reply by [**lelong37**](https://github.com/lelong37) (Coordinator) on Sep 23, 2014 @ 1:26 PM 
+
+* But to summarize, I would highly recommend watching Long Le’s video.  If you are a software developer and/or architect, I guarantee you will be impressed.  
+by [**7thSunSoftware**](https://7thsunsoftware.wordpress.com/2014/07/21/unit-of-work-repository-framework-review) on July 21, 2014
      
 *  great job! can you add support to optimistic concurrency?  
 by [**beziel](https://www.codeplex.com/site/users/view/beziel) on Jun 2, 2014 @ 6:26 AM 
