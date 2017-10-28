@@ -1,10 +1,7 @@
-There are the **only two (2)** requirements to bootstrap your app and integrate with the framework.
+There are the **only one** requirement to bootstrap your app and integrate with the framework.
 
 1. All entities are required to implement `ITrackable`, we've done this through implementing a base entity class ([Entity.cs](https://github.com/lelong37/URF/blob/master/main/Source/Repository.Pattern.Ef6/Entity.cs)) which are entities inherit (e.g. [Customer.cs](https://github.com/lelong37/URF/blob/master/main/Sample/Northwind.Entities/Models/Customer.cs)).
 _Note: we use the [EF Power Tools from EF Team](https://visualstudiogallery.msdn.microsoft.com/72a60b14-1581-4b9b-89f2-846072eff19d), and modified the T4 templates to generate our entities to inherit Entity.cs._ 
-
-2. Your `DbContext `is required to inherit from [DataContext](https://github.com/lelong37/URF/blob/master/main/Source/Repository.Pattern.Ef6/DataContext.cs).
-_Note: we use the EF Power Tools and modified the T4 templates so when the DbContext is generated it already inherits `DataContext`.
 
 Installation Notes:
 
