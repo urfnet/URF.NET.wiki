@@ -90,8 +90,8 @@ public class ProductController : ODataController
             return BadRequest();
         }
 
-		product.ObjectState = ObjectState.Modified;
-		_productService.Update(product);
+	product.ObjectState = ObjectState.Modified;
+	_productService.Update(product);
 
         try
         {
@@ -120,7 +120,7 @@ public class ProductController : ODataController
             return BadRequest(ModelState);
         }
 
-		product.ObjectState = ObjectState.Added;
+	product.ObjectState = ObjectState.Added;
         _productService.Insert(product);
         await _unitOfWork.SaveChangesAsync();
 
@@ -145,8 +145,8 @@ public class ProductController : ODataController
 
         patch.Patch(product);
 
-		product.ObjectState = ObjectState.Modified;
-		_productService.Update(product);
+	product.ObjectState = ObjectState.Modified;
+	_productService.Update(product);
 
         try
         {
@@ -176,8 +176,8 @@ public class ProductController : ODataController
             return NotFound();
         }
 
-		product.ObjectState = ObjectState.Deleted;
-		_productService.Delete(product);
+	product.ObjectState = ObjectState.Deleted;
+	_productService.Delete(product);
         await _unitOfWork.SaveChangesAsync();
 
         return StatusCode(HttpStatusCode.NoContent);
@@ -229,7 +229,7 @@ public class ProductController : ODataController
 
     private bool ProductExists(int key)
     {
-		return _productService.Query(e => e.ProductID == key).Select().Any();
+	return _productService.Query(e => e.ProductID == key).Select().Any();
     }
 }
 ```
