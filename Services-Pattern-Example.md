@@ -63,7 +63,7 @@ public class ProductController : ODataController
     [Queryable(AllowedQueryOptions = AllowedQueryOptions.All)]
     public IQueryable<Product> GetProduct()
     {
-        return _productService.ODataQueryable();
+        return _productService.Queryable();
     }
 
     // GET odata/Product(5)
