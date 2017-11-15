@@ -35,7 +35,7 @@ public class CustomerController : ODataController
     // GET odata/Customer
     public IQueryable<Customer> GetCustomer()
     {
-        return _customerService.ODataQueryable();
+        return _customerRepository.Queryable();
     }
 
     // GET odata/Customer(5)
